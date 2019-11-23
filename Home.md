@@ -26,7 +26,7 @@ However, they should be close enough.
 
 [Custom Hooks](7.customHooks)
 
-[0](8.exercises.0)
+[Exercise Time](8.exercises.0)
 
 [Outro](outro)
 
@@ -43,6 +43,8 @@ Without further ado,
 <summary>here is the list:</summary>
 
 [useFocus](8.exercises.1.useFocus.xercise)
+
+[useField](8.exercises.2.useField.xercise)
 
 [useApp](8.exercises.3.useApp.xercise)
 
