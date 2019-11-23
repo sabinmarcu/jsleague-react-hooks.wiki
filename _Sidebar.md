@@ -10,9 +10,9 @@
 
 </summary>
 
-[Presentation](https://sabinmarcu.github.io/jsleague-docker)
+[Presentation](https://sabinmarcu.github.io/jsleague-react-hooks)
 
-[Repo](https://github.com/sabinmarcu/jsleague-docker)
+[Repo](https://github.com/sabinmarcu/jsleague-react-hooks)
 
 </details> 
 
